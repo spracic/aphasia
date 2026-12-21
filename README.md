@@ -1,4 +1,6 @@
 Aphasia and dyslexia reconstruction models. 
 
 Here we present a first-edition pipeline of our bespoke aphasia and dyslexia reconstruction methods for the Spanish language.
-For aphasia, the preprocessing notebook 
+For aphasia, the preprocessing notebook cleans the transcripts extracted from AphasiaBank and outputs a .txt file which can then be fed to the model for reconstruction.
+
+We present two methods for reconstruction: zero-shot and one-shot prompting, as outlined in our initial paper. In the “requirements.txt” folder you can find the list of dependencies that need to be installed prior to running the model. 
