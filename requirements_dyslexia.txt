@@ -1,0 +1,6 @@
+language_tool_python 
+gradio 
+symspellpy 
+wordfreq 
+transformers 
+torch
