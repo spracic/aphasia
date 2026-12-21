@@ -4,7 +4,7 @@ import language_tool_python
 print("Initializing LanguageTool for Spanish...")
 tool = language_tool_python.LanguageTool('es')
 
-def process_aphasic_csv(input_csv_path: str, output_csv_path: str):
+def process_dyslexic_csv(input_csv_path: str, output_csv_path: str):
     try:
         df = pd.read_csv(input_csv_path)
     except FileNotFoundError:
@@ -46,6 +46,6 @@ def process_aphasic_csv(input_csv_path: str, output_csv_path: str):
 input_file = "dyslexia_parallel_corpus.csv"
 output_file = "corrected_sentences.csv"
 
-process_aphasic_csv(input_file, output_file)
+process_dyslexic_csv(input_file, output_file)
 
 tool.close()
